@@ -1,0 +1,68 @@
+# LocateMD
+
+Proposed level of achievement: **Apollo 11**
+
+## Motivation
+
+All of us have had experiences of falling ill and ended up **waiting for hours** at the clinic to consult the doctor. In most cases, the clinics adopt a primitive method of **calling out our names** when it's our turn. We find the entire experience unbearable as we **waste** precious time that could be better spent resting at home.
+
+## Aim
+
+**Think Chope but for clinics.** Through this app, we aim to revolutionize the way we interact with clinics.
+
+## User Stories
+
+1. As a patient who just fell ill, I want to be able to **book impromptu visits** to my doctor so that I don't have to wait in person for hours when I'm already feeling miserable.
+2. As a patient who has a long-term condition, I want to be able to book appointments **in advance** with my doctor.
+3. As an assistant in the clinic, I want to **automate** the process of managing the queue of patients so I can focus my efforts on helping out the doctor.
+
+## How are we different?
+
+Our closest competitor is Health Buddy by SingHealth. However, there are some crucial differences between us and them.
+
+Their app only targets hospitals and clinics under their organisation whereas we are targetting all clinics without discrimination. The standard queueing system our app provides across different clinics will help to give users a better idea of the healthcare options beyond the SingHealth group.
+
+## Scope and Design
+
+A **webapp** viewable on mobile serves as the interface for patients to schedule their visits to the doctor seamlessly. Patients will be able to monitor their waiting time in real time on the app and receive notifications when it is almost their turn. The same webapp is used by clinics to manage their appointments and patients.
+
+A **backend server** to handle server-side logic such as queueing, notifications and database management.
+
+## Timeline
+
+Features to be completed by end-June:
+
+1. **Vue** app that is optimized for mobile and web
+    - Features for patients:
+        - [ ] Schedule impromptu visits
+        - [ ] Find nearby clinics
+        - [ ] Book appointments in advance
+    - Features for clinics:
+        - [ ] Manage appointments and patients (Views: Table, Calendar)
+
+2. Backend server and database
+    - [ ] User management system
+    - [ ] Backend logic for Queue system
+    - [ ] Set up Firebase
+    - [ ] Issue SMS notifications
+
+Features to be completed by mid-July:
+
+- [ ] Chat system between doctor and patient for follow-ups
+- [ ] Reviews system for clinics (TBD)
+- [ ] Navigation to clinic with estimated travel time
+
+## Project log
+
+| S\N | Task | Date | YuJia (hrs) | John (hrs) | Remarks |
+| - | -------- | ------- | - | - | - |
+| 1 | Liftoff Day 1 | 14 May | 8 | 8 |   |
+| 2 | Liftoff Day 2 | 15 May | 8 | 8 |   |
+| 3 | Team Meeting & Initial Planning | 16 May | 2 | 2 | <ol><li> Developed the project idea and determined technologies required </li><li> Discussed implementation details and features </li></ol> | 
+| 4 | Team Meeting: Change of project idea | 21 May | 3 | 3 | After much deliberation, we felt that the market for project management tools is already saturated. Hence we decided to embark on a new idea. |
+| 5 | Team Discussion: Implementation details and initial project structure | 26 May | 2 | 2 | <ol><li>Discussed in-depth about our project idea and decided to develop a webapp together with a backend to handle logic</li><li>Defined MVP features that is crucial to usability and appeal</li></ol> | 
+
+| Total hours | Yu Jia | John |
+| ----------- | ------ | ---- |
+| infinity | and | beyond |
+| 46 | 23 | 23 |
