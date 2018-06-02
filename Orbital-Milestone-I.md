@@ -1,4 +1,4 @@
-# LocateMD
+![LocateMD](https://github.com/yujiatay/LocateMD/blob/master/assets/logo_raster_300x59.png)
 
 Proposed level of achievement: **Apollo 11**
 
@@ -16,6 +16,8 @@ All of us have had experiences of falling ill and ended up **waiting for hours**
 2. As a patient who has a long-term condition, I want to be able to book appointments **in advance** with my doctor.
 3. As an assistant in the clinic, I want to **automate** the process of managing the queue of patients so I can focus my efforts on helping out the doctor.
 
+![User story](https://github.com/yujiatay/LocateMD/blob/master/assets/user_story_flowchart.jpg)
+
 ## How are we different?
 
 Our closest competitor is Health Buddy by SingHealth. However, there are some crucial differences between us and them.
@@ -24,32 +26,34 @@ Their app only targets hospitals and clinics under their organisation whereas we
 
 ## Scope and Design
 
-A **webapp** viewable on mobile serves as the interface for patients to schedule their visits to the doctor seamlessly. Patients will be able to monitor their waiting time in real time on the app and receive notifications when it is almost their turn. The same webapp is used by clinics to manage their appointments and patients.
+A **mobile app** serves as the interface for patients to schedule their visits to the doctor seamlessly. Patients will be able to monitor their waiting time in real time on the app and receive notifications when it is almost their turn. The same webapp is used by clinics to manage their appointments and patients.
 
 A **backend server** to handle server-side logic such as queueing, notifications and database management.
+
+![Software Architecture Diagram](https://github.com/yujiatay/LocateMD/blob/master/assets/software_architecture_diagram.png)
 
 ## Timeline
 
 Features to be completed by end-June:
 
-1. **Vue** app that is optimized for mobile and web
-    - Features for patients:
+1. Frontend apps
+    - React Native mobile app for patients:
         - [ ] Schedule impromptu visits
         - [ ] Find nearby clinics
         - [ ] Book appointments in advance
-    - Features for clinics:
+    - React webapp for clinics:
         - [ ] Manage appointments and patients (Views: Table, Calendar)
 
 2. Backend server and database
     - [ ] User management system
-    - [ ] Backend logic for Queue system
-    - [ ] Set up Firebase
+    - [ ] Backend logic for queueing and appointment booking 
     - [ ] Issue SMS notifications
+    - [ ] Configure database schemas
 
 Features to be completed by mid-July:
 
+- [ ] Consideration of more complex factors during appointment scheduling such as number of doctors available and their individual working hours
 - [ ] Chat system between doctor and patient for follow-ups
-- [ ] Reviews system for clinics (TBD)
 - [ ] Navigation to clinic with estimated travel time
 
 ## Project log
