@@ -19,9 +19,6 @@ All of us have had experiences of falling ill and ended up **waiting for hours**
 
 ## How are we different?
 
-> Our closest competitor is Health Buddy by SingHealth. However, there are some crucial differences between us and them.
-> Their app only targets hospitals and clinics under their organisation whereas we are targeting all clinics without discrimination. The standard queueing system our app provides across different clinics will help to give users a better idea of the healthcare options beyond the SingHealth group.
-
 Our closest competitors are HealthHub SG by Health Promotion Board and Health Buddy by SingHealth.
 Looking through the reviews of both apps, you can see that these are their largest flaws:
 1. Poor reliability and connectivity with SingPass authentication
@@ -29,8 +26,6 @@ Looking through the reviews of both apps, you can see that these are their large
 3. Only caters to public hospitals and polyclinics
 
 We seek to surpass these competitors with an app that provides users with the full range of clinics around Singapore, and a fuss-free and intuitive interface for booking of appointments.
-
-
 
 ## Scope and Design
 
@@ -75,9 +70,9 @@ Features to be completed by mid-July:
 | 3 | Team Meeting & Initial Planning | 16 May | 2 | 2 | <ol><li> Developed the project idea and determined technologies required </li><li> Discussed implementation details and features </li></ol> | 
 | 4 | Team Meeting: Change of project idea | 21 May | 3 | 3 | After much deliberation, we felt that the market for project management tools is already saturated. Hence we decided to embark on a new idea. |
 | 5 | Team Discussion: Implementation details and initial project structure | 26 May | 2 | 2 | <ol><li>Discussed in-depth about our project idea and decided to develop a webapp together with a backend to handle logic</li><li>Defined MVP features that is crucial to usability and appeal</li></ol> |
-| 6 | Milestone 1 Report and more discussion about implementation details | 1 Jun | 4 | 4 | <ol><li>John designed the logo and organised our thoughts into a software architecture diagram. He also structured our database schemas with appointment scheduling in mind as it is critical for our queueing system. </li><li>Yu Jia came up with the user story flowchart diagram to show how our app aims to solve the core problem regarding waiting times. He also explored various frameworks and decided to choose React as we required hybrid development.</li></ol> Together, we wrote the rest of the report. |  
+| 6 | Milestone 1 Report and more discussion about implementation details | 1 Jun | 6 | 6 | <ol><li>John designed the logo and organised our thoughts into a software architecture diagram. He also structured our database schemas with appointment scheduling in mind as it is critical for our queueing system. </li><li>Yu Jia came up with the user story flowchart diagram to show how our app aims to solve the core problem regarding waiting times. He also explored various frameworks and decided to choose React as we required hybrid development.</li></ol> Together, we wrote the rest of the report. |  
 
 | Total hours | Yu Jia | John |
 | ----------- | ------ | ---- |
-| 54 | 27 | 27 |
+| 58 | 29 | 29 |
 
