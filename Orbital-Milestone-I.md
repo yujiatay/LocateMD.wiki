@@ -14,7 +14,6 @@ All of us have had experiences of falling ill and ended up **waiting for hours**
 
 1. As a patient who just fell ill, I want to be able to **book impromptu visits** to my doctor so that I don't have to wait in person for hours when I'm already feeling miserable.
 2. As a patient who has a long-term condition, I want to be able to book appointments **in advance** with my doctor.
-3. As an assistant in the clinic, I want to **automate** the process of managing the queue of patients so I can focus my efforts on helping out the doctor.
 
 ![User story](https://github.com/yujiatay/LocateMD/blob/master/assets/user_story_flowchart.jpg)
 
@@ -26,7 +25,9 @@ Their app only targets hospitals and clinics under their organisation whereas we
 
 ## Scope and Design
 
-A **mobile app** serves as the interface for patients to schedule their visits to the doctor seamlessly. Patients will be able to monitor their waiting time in real time on the app and receive notifications when it is almost their turn. The same webapp is used by clinics to manage their appointments and patients.
+A **mobile app** serves as the interface for patients to schedule their visits to the doctor seamlessly. Patients will be able to monitor their waiting time in real time on the app and receive notifications when it is almost their turn. 
+
+A **webapp** is used by clinics to manage their appointments and patients. 
 
 A **backend server** to handle server-side logic such as queueing, notifications and database management.
 
