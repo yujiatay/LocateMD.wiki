@@ -36,7 +36,7 @@ We seek to surpass these competitors with an app that provides users with the fu
 
 A **mobile app** serves as the interface for patients to schedule their visits to the doctor seamlessly. Patients will be able to monitor their waiting time in real time on the app and receive notifications when it is almost their turn. 
 
-A **webapp** is used by clinics to manage their appointments and patients. 
+A **web app** is used by clinics to manage their appointments and patients. 
 
 A **backend server** to handle server-side logic such as queueing, notifications and database management.
 
@@ -81,4 +81,3 @@ Features to be completed by mid-July:
 | ----------- | ------ | ---- |
 | 54 | 27 | 27 |
 
-***
