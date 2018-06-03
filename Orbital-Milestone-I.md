@@ -28,7 +28,7 @@ Looking through the reviews of both apps, you can see that these are their large
 2. Troublesome interface for booking of appointments
 3. Only caters to public hospitals and polyclinics
 
-We seek to surpass these competitors with an app that provides users with the full range of clinics around Singapore, with a fuss-free and intuitive interface for booking of appointments.
+We seek to surpass these competitors with an app that provides users with the full range of clinics around Singapore, and a fuss-free and intuitive interface for booking of appointments.
 
 
 
