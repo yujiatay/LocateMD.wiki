@@ -19,9 +19,18 @@ All of us have had experiences of falling ill and ended up **waiting for hours**
 
 ## How are we different?
 
-Our closest competitor is Health Buddy by SingHealth. However, there are some crucial differences between us and them.
+> Our closest competitor is Health Buddy by SingHealth. However, there are some crucial differences between us and them.
+> Their app only targets hospitals and clinics under their organisation whereas we are targeting all clinics without discrimination. The standard queueing system our app provides across different clinics will help to give users a better idea of the healthcare options beyond the SingHealth group.
 
-Their app only targets hospitals and clinics under their organisation whereas we are targetting all clinics without discrimination. The standard queueing system our app provides across different clinics will help to give users a better idea of the healthcare options beyond the SingHealth group.
+Our closest competitors are HealthHub SG by Health Promotion Board and Health Buddy by SingHealth.
+Looking through the reviews of both apps, you can see that these are their largest flaws:
+1. Poor reliability and connectivity with SingPass authentication
+2. Troublesome interface for booking of appointments
+3. Only caters to public hospitals and polyclinics
+
+We seek to surpass these competitors with an app that provides users with the full range of clinics around Singapore, with a fuss-free and intuitive interface for booking of appointments.
+
+
 
 ## Scope and Design
 
@@ -71,3 +80,5 @@ Features to be completed by mid-July:
 | Total hours | Yu Jia | John |
 | ----------- | ------ | ---- |
 | 54 | 27 | 27 |
+
+***
