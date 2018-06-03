@@ -56,6 +56,7 @@ Features to be completed by end-June:
     - [ ] Backend logic for queueing and appointment booking 
     - [ ] Issue SMS notifications
     - [ ] Configure database schemas
+    - [ ] Data security 
 
 Features to be completed by mid-July:
 
