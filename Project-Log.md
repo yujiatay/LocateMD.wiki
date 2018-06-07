@@ -8,8 +8,9 @@
 | 4 | Team Meeting: Change of project idea | 21 May | 3 | 3 | After much deliberation, we felt that the market for project management tools is already saturated. Hence we decided to embark on a new idea. |
 | 5 | Team Discussion: Implementation details and initial project structure | 26 May | 2 | 2 | <ol><li>Discussed in-depth about our project idea and decided to develop a webapp together with a backend to handle logic</li><li>Defined MVP features that is crucial to usability and appeal</li></ol> |
 | 6 | Milestone 1 Report and more discussion about implementation details | 1 Jun | 10 | 10 | <ol><li>John designed the logo and organised our thoughts into a software architecture diagram. He also structured our database schemas with appointment scheduling in mind as it is critical for our queueing system. </li><li>Yu Jia came up with the user story flowchart diagram to show how our app aims to solve the core problem regarding waiting times. He also explored various frameworks and decided to choose React as we required hybrid development.</li></ol> Together, we wrote the rest of the report. |
-| 7 | Picking up technologies such as React, Firebase | 2 - 6 Jun | 20 | 20 | <ol><li>Yu Jia picked up front end development skills i.e. the suite of React tools such as router, redux, etc.</li><li>John learnt how to configure Firebase for our use cases and also explored its many features. </li></ol>
+| 7 | Picking up technologies such as React, Firebase | 2 - 6 Jun | 20 | 20 | We picked up front end development skills i.e. the suite of React tools such as router, redux, etc. We also learnt how to configure Firebase for our use cases and tried its many features. </li></ol> | 
+| 8 | Programming at home | 8 Jun | 4 | 4 | We set up the React web app and integrated it with Firebase user authentication. Continuous Integration tool (Travis) was also configured but unit tests have yet to be written. Raw dataset for clinics were downloaded. | 
 
 | Total hours | Yu Jia | John |
 | ----------- | ------ | ---- |
-| 106 | 53 | 53 |
+| 114 | 57 | 57 |
