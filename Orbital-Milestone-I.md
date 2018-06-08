@@ -79,3 +79,4 @@ Features to be completed by mid-July:
 | ----------- | ------ | ---- |
 | 66 | 33 | 33 |
 
+For our updated project log, please refer to [this](https://github.com/yujiatay/LocateMD/wiki/Project-Log) instead
