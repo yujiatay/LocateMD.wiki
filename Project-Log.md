@@ -10,7 +10,8 @@
 | 6 | Milestone 1 Report and more discussion about implementation details | 1 Jun | 10 | 10 | <ol><li>John designed the logo and organised our thoughts into a software architecture diagram. He also structured our database schemas with appointment scheduling in mind as it is critical for our queueing system. </li><li>Yu Jia came up with the user story flowchart diagram to show how our app aims to solve the core problem regarding waiting times. He also explored various frameworks and decided to choose React as we required hybrid development.</li></ol> Together, we wrote the rest of the report. |
 | 7 | Picking up technologies such as React, Firebase | 2 - 6 Jun | 20 | 20 | We picked up front end development skills i.e. the suite of React tools such as router, redux, etc. We also learnt how to configure Firebase for our use cases and tried its many features. </li></ol> | 
 | 8 | Programming at home | 8 Jun | 4 | 4 | We set up the React web app and integrated it with Firebase user authentication. Continuous Integration tool (Travis) was also configured but unit tests have yet to be written. Raw dataset for clinics were downloaded. | 
+| 9 | Programming at home | 10 Jun | 7 | 7 | We continued to improve UI aspects of the app by updating the registration, sign in and password forget forms and also created separate views for non-authenticated and authenticated states. Furthermore, we also worked on our backend logic to allow patients to schedule appointments and be added to queues. | 
 
 | Total hours | Yu Jia | John |
 | ----------- | ------ | ---- |
-| 114 | 57 | 57 |
+| 128 | 64 | 64 |
