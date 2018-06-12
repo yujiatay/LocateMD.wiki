@@ -11,7 +11,8 @@
 | 7 | Picking up technologies such as React, Firebase | 2 - 6 Jun | 20 | 20 | We picked up front end development skills i.e. the suite of React tools such as router, redux, etc. We also learnt how to configure Firebase for our use cases and tried its many features. </li></ol> | 
 | 8 | Programming at home | 8 Jun | 4 | 4 | We set up the React web app and integrated it with Firebase user authentication. Continuous Integration tool (Travis) was also configured but unit tests have yet to be written. Raw dataset for clinics were downloaded. | 
 | 9 | Programming at home | 10 Jun | 7 | 7 | We continued to improve UI aspects of the app by updating the registration, sign in and password forget forms and also created separate views for non-authenticated and authenticated states. Furthermore, we also worked on our backend logic to allow patients to schedule appointments and be added to queues. | 
+| 10 | Programming at home | 11 Jun | 4 | 4 | We introduced views for Appointments namely Table and Calendar format. The intention is to provide an intuitive UI for the clinics to visualize their pending appointments so as to not disrupt the current workflow. We also started on formatting the data for display in the two views but have yet to complete. | 
 
 | Total hours | Yu Jia | John |
 | ----------- | ------ | ---- |
-| 128 | 64 | 64 |
+| 136 | 68 | 68 |
