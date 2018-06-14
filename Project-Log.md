@@ -12,7 +12,8 @@
 | 8 | Programming at home | 8 Jun | 4 | 4 | We set up the React web app and integrated it with Firebase user authentication. Continuous Integration tool (Travis) was also configured but unit tests have yet to be written. Raw dataset for clinics were downloaded. | 
 | 9 | Programming at home | 10 Jun | 7 | 7 | We continued to improve UI aspects of the app by updating the registration, sign in and password forget forms and also created separate views for non-authenticated and authenticated states. Furthermore, we also worked on our backend logic to allow patients to schedule appointments and be added to queues. | 
 | 10 | Programming at home | 11 Jun | 4 | 4 | We introduced views for Appointments namely Table and Calendar format. The intention is to provide an intuitive UI for the clinics to visualize their pending appointments so as to not disrupt the current workflow. We also started on formatting the data for display in the two views but have yet to complete. | 
+| 11 | Programming at home && Learning React Native | 12 - 14 Jun | 5 | 5 | We further developed on the logic for appointment scheduling and decided that we required more flexibility than what the basic Firebase Real-time Database APIs provide so we started to port some methods over to Firebase Cloud Functions. Also, we picked up React Native together with the important libraries that we were going to use and started to code the mobile app. |
 
 | Total hours | Yu Jia | John |
 | ----------- | ------ | ---- |
-| 136 | 68 | 68 |
+| 146 | 73 | 73 |
