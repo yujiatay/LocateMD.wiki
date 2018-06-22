@@ -49,13 +49,13 @@ Features to be completed by end-June:
         - [ ] Find nearby clinics
         - [ ] Book appointments in advance
     - React webapp for clinics:
-        - [ ] Manage appointments and patients (Views: Table, Calendar)
+        - [X] Manage appointments and patients (Views: Table, Calendar)
 
 2. Backend server and database
-    - [ ] User management system
-    - [ ] Backend logic for queueing and appointment booking 
+    - [X] User management system
+    - [X] Backend logic for queueing and appointment booking 
     - [ ] Issue SMS notifications
-    - [ ] Configure database schemas
+    - [X] Configure database schemas
     - [ ] Data security 
 
 Features to be completed by mid-July:
