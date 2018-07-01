@@ -1,4 +1,4 @@
-![LocateMD](https://github.com/yujiatay/LocateMD/blob/master/assets/logo_raster_300x59.png)
+![LocateMD](https://github.com/yujiatay/LocateMD/blob/master/assets/logos/logo_raster_300x59.png)
 
 _A booking app for your healthcare appointments_
 
