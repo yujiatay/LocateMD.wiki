@@ -1,4 +1,4 @@
-![LocateMD](https://github.com/yujiatay/LocateMD/blob/master/assets/logo_raster_300x59.png)
+![LocateMD](https://github.com/yujiatay/LocateMD/blob/master/assets/logos/logo_raster_300x59.png)
 
 _A booking app for your clinic appointments_
 
@@ -17,7 +17,7 @@ All of us have had experiences of falling ill and ended up **waiting for hours**
 1. As a patient who just fell ill, I want to be able to **book impromptu visits** to my doctor so that I don't have to wait in person for hours when I'm already feeling miserable.
 2. As a patient who has a long-term condition, I want to be able to book appointments **in advance** with my doctor.
 
-![User story](https://github.com/yujiatay/LocateMD/blob/master/assets/user_story_flowchart.jpg)
+![User story](https://github.com/yujiatay/LocateMD/blob/master/docs/milestone_1/user_story_flowchart.jpg)
 
 ## How are we different?
 
@@ -37,7 +37,7 @@ A **web app** is used by clinics to manage their appointments and patients.
 
 A **backend server** to handle server-side logic such as queueing, notifications and database management.
 
-![Software Architecture Diagram](https://github.com/yujiatay/LocateMD/blob/master/assets/software_architecture_diagram.png)
+![Software Architecture Diagram](https://github.com/yujiatay/LocateMD/blob/master/docs/milestone_1/software_architecture_diagram.png)
 
 ## Timeline
 
