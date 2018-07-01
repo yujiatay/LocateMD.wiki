@@ -45,9 +45,9 @@ Features to be completed by end-June:
 
 1. Frontend apps
     - React Native mobile app for patients:
-        - [ ] Schedule impromptu visits
-        - [ ] Find nearby clinics
-        - [ ] Book appointments in advance
+        - [X] Schedule impromptu visits
+        - [X] Find nearby clinics
+        - [X] Book appointments in advance
     - React webapp for clinics:
         - [X] Manage appointments and patients (Views: Table, Calendar)
 
