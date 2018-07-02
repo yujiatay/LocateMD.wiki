@@ -16,6 +16,8 @@ Proposed level of achievement: **Apollo 11**
     <img style="" src="https://raw.githubusercontent.com/yujiatay/LocateMD/master/docs/videos/booking.gif" width="30%"/>
 </div>
 
+_Gifs may appear fuzzy due to low screen resolution, zoom in for a clearer view._
+
 ## For Milestone II, we have implemented the following...
 
 ### Mobile
