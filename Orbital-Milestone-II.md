@@ -1,3 +1,5 @@
+
+***
 ![LocateMD](https://github.com/yujiatay/LocateMD/blob/master/assets/logos/logo_raster_300x59.png)
 
 _A booking app for your healthcare appointments_
@@ -9,9 +11,9 @@ Proposed level of achievement: **Apollo 11**
 2. Provides an intuitive swiping UI for user to browse through nearby clinics
 3. Quick and easy booking in just **3 taps!**
 <div>
-    <img style="" src="https://raw.githubusercontent.com/yujiatay/LocateMD/master/docs/videos/search%20bar.gif" width="33%"/>
-    <img style="" src="https://raw.githubusercontent.com/yujiatay/LocateMD/master/docs/videos/swiper.gif" width="33%"/>
-    <img style="" src="https://raw.githubusercontent.com/yujiatay/LocateMD/master/docs/videos/booking.gif" width="33%"/>
+    <img style="" src="https://raw.githubusercontent.com/yujiatay/LocateMD/master/docs/videos/search%20bar.gif" width="20%"/>
+    <img style="" src="https://raw.githubusercontent.com/yujiatay/LocateMD/master/docs/videos/swiper.gif" width="20%"/>
+    <img style="" src="https://raw.githubusercontent.com/yujiatay/LocateMD/master/docs/videos/booking.gif" width="20%"/>
 </div>
 
 ## For Milestone II, we have implemented the following...
@@ -115,3 +117,7 @@ Proposed level of achievement: **Apollo 11**
 - Integrate with other calendars (e.g. Google Calendar)
     - Advanced users may have their preferred calendar that is used to keep track of all their general appointments. The option to export clinic appointments made through our app will make it easier for such users.
 
+
+***
+
+***
