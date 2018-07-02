@@ -19,7 +19,7 @@ _Gifs may appear fuzzy due to low screen resolution, zoom in for a clearer view.
 
 ### Webapp
 1. View booked appointments and real-time queue for their clinic, **updated in real-time!** 
-<img style="" src="https://raw.githubusercontent.com/yujiatay/LocateMD/master/docs/images/webapp.PNG" />
+<img style="" src="https://raw.githubusercontent.com/yujiatay/LocateMD/master/docs/videos/webapp.gif" />
 
 
 ## For Milestone II, we have implemented the following...
