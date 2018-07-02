@@ -1,5 +1,3 @@
-
-***
 ![LocateMD](https://github.com/yujiatay/LocateMD/blob/master/assets/logos/logo_raster_300x59.png)
 
 _A booking app for your healthcare appointments_
@@ -118,8 +116,3 @@ _Gifs may appear fuzzy due to low screen resolution, zoom in for a clearer view.
 
 - Integrate with other calendars (e.g. Google Calendar)
     - Advanced users may have their preferred calendar that is used to keep track of all their general appointments. The option to export clinic appointments made through our app will make it easier for such users.
-
-
-***
-
-***
