@@ -5,6 +5,7 @@ _A booking app for your healthcare appointments_
 Proposed level of achievement: **Apollo 11**
 
 ## Features Preview
+### Mobile
 1. Retrieves nearest clinics to user and provides search/filter capabilities
 2. Provides an intuitive swiping UI for user to browse through nearby clinics
 3. Quick and easy booking in just **3 taps!**
@@ -15,6 +16,11 @@ Proposed level of achievement: **Apollo 11**
 </div>
 
 _Gifs may appear fuzzy due to low screen resolution, zoom in for a clearer view._
+
+### Webapp
+1. View booked appointments and real-time queue for their clinic, **updated in real-time!** 
+<img style="" src="https://raw.githubusercontent.com/yujiatay/LocateMD/master/docs/images/webapp.PNG" />
+
 
 ## For Milestone II, we have implemented the following...
 
@@ -113,6 +119,5 @@ _Gifs may appear fuzzy due to low screen resolution, zoom in for a clearer view.
 ### Webapp
 - Onboarding form for new clinics to key in details
     - The dummy clinic data used for this milestone was manually keyed into our database. A form will be provided on clinic sign up to request for clinic information such as their address and their opening hours
-
 - Integrate with other calendars (e.g. Google Calendar)
     - Advanced users may have their preferred calendar that is used to keep track of all their general appointments. The option to export clinic appointments made through our app will make it easier for such users.
