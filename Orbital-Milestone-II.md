@@ -8,7 +8,7 @@ Proposed level of achievement: **Apollo 11**
 ### Mobile
 1. Retrieves nearest clinics to user and provides search/filter capabilities
 2. Provides an intuitive swiping UI for user to browse through nearby clinics
-3. Quick and easy booking in just **3 taps!**
+3. Quick and easy booking in just **3 taps**
 <div>
     <img style="" src="https://raw.githubusercontent.com/yujiatay/LocateMD/master/docs/videos/search%20bar.gif" width="30%"/>
     <img style="" src="https://raw.githubusercontent.com/yujiatay/LocateMD/master/docs/videos/swiper.gif" width="30%"/>
@@ -18,7 +18,7 @@ Proposed level of achievement: **Apollo 11**
 _Gifs may appear fuzzy due to low screen resolution, zoom in for a clearer view._
 
 ### Webapp
-1. View booked appointments and real-time queue for their clinic, **updated in real-time!** 
+1. View booked appointments and real-time queue for their clinic, **updated in real-time** 
 <img style="" src="https://raw.githubusercontent.com/yujiatay/LocateMD/master/docs/videos/webapp.gif" />
 
 
@@ -103,6 +103,20 @@ _Gifs may appear fuzzy due to low screen resolution, zoom in for a clearer view.
     </td>
   </tr>
 </table>
+
+### Testing
+Our prototype was only up in the week leading up to this Milestone submission and we were hence unable to do any extensive testing. To get a rough gauge of our UI/UX design, we let colleagues at our workplace play around with the interface of the app and listened to their suggestions and comments.
+Comments on our UI include:
+- Features and capabilities of our interface were unclear
+    - Did not know that cards could be swiped
+    - Did not know what elements were pressable
+- Booking screen confusing at times
+    - When no booking slots are available, it is confusing to have real-time queue shown as a 'slot'
+
+Comments on our functionality:
+- Limited usability as people do not visit clinics that often
+
+We will be addressing these comments towards Milestone III, looking at how to make the features of our minimal UI clearer, as well as to explore additional functionalities to extend the use case of our app while maintaining an elegant interface.
 
 ## We intend to complete the following by Milestone III...
 
