@@ -17,7 +17,9 @@
 | 13 | Programming at our free time | 17 - 22 Jun | 18 | 18 | We added more libraries to our mobile app to support behaviors such as state persistence and also made progress on the Find Nearby Clinics feature. Quite some time was spent on debugging hidden bugs that were introduced during our initial configuration as it wasn't complete. Furthermore, we improved the way we were processing queries for appointments on Firebase and worked on making the queueing time estimation as accurate as possible. Currently, clinic service time is set as a fixed duration but we intend to adjust it based on data we receive in the future. |
 | 14 | Programming at our free time | 23 - 30 Jun | 32 | 32 | Throughout this period, we introduced and enhanced many features in our mobile app and backend such as search functionality for nearby clinics, swiper deck to preview clinics for UI, booking page for user to choose between real-time queue and advance bookings. Features were added to the backend to provide queue numbers and append user names to the appointment. Appointment booking on the mobile app was also improved to take into account clinic opening hours.|
 | 15 | Milestone 2 Deliverables | 2 Jul | 5 | 5 | Time was spent on user testing and creation of report, poster and videos. | 
+| 16 | User testing | 16 - 20 Jul | 15 | 15 | Before continuing with development, we wanted to find out more extensively about how our app appeals to users. As such, we spent the past week getting potential users to try our working prototype.
+| 17 | App development at our free time | 22 - 24 Jul | 8 | 8 | We resumed programming and began to work on features that we have stated in our Milestone II report such as the onboarding form for clinics and travel time estimation for end users. |
 
 | Total hours | Yu Jia | John |
 | ----------- | ------ | ---- |
-| 276 | 138 | 138 |
+| 322 | 161 | 161 |
