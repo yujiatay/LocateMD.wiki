@@ -18,7 +18,7 @@
 | 14 | Programming at our free time | 23 - 30 Jun | 32 | 32 | Throughout this period, we introduced and enhanced many features in our mobile app and backend such as search functionality for nearby clinics, swiper deck to preview clinics for UI, booking page for user to choose between real-time queue and advance bookings. Features were added to the backend to provide queue numbers and append user names to the appointment. Appointment booking on the mobile app was also improved to take into account clinic opening hours.|
 | 15 | Milestone 2 Deliverables | 2 Jul | 5 | 5 | Time was spent on user testing and creation of report, poster and videos. | 
 | 16 | User testing | 16 - 20 Jul | 15 | 15 | Before continuing with development, we wanted to find out more extensively about how our app appeals to users. As such, we spent the past week getting potential users to try our working prototype.
-| 17 | App development at our free time | 22 - 24 Jul | 8 | 8 | We resumed programming and began to work on features that we have stated in our Milestone II report such as the onboarding form for clinics and travel time estimation for end users. |
+| 17 | App development at our free time | 22 - 24 Jul | 8 | 8 | We resumed programming and began to work on features that we have stated in our Milestone II report such as the onboarding form for clinics and travel time estimation for end users. A minor setback we faced was when we assumed we could use Google Maps Distance Matrix to calculate travel time but it turned out to be paid service. Fortunately, we found an alternative - OneMap API which is free and provides other details regarding the routes.|
 
 | Total hours | Yu Jia | John |
 | ----------- | ------ | ---- |
