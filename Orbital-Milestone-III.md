@@ -17,7 +17,7 @@ Some clips showing the use case
 - [Notifications](#Mobile-App)
 - [Signup form](#Web-App)
 
-## Queue and Booking System
+### Queue and Booking System
 - Concerns:
     - Slotting patients into existing queues
     - Resolving real-time queue with clashing booked slots
