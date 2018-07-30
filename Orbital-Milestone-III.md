@@ -140,7 +140,7 @@ _Gifs may appear fuzzy due to low screen resolution, zoom in for a clearer view.
 We attempted the following methods to help improve our project:
 - User stories
     - We have been following the user stories we constructed since Milestone I as the guideline for many of the decisions we made. E.g. the inclusion of real-time queue instead of just an advance booking system as this allows flexibility for both the patient and the clinic. 
-- 
+- Usability testing with high-fidelity artefacts i.e. working app prototype
     - Towards the end of Milestone II as well as the beginning of Milestone III, we went around asking our colleagues and friends to try using our app prototype and we received helpful feedback e.g. UI components can be clearer, questions about our functionalities, and suggestions to better suit their needs e.g. online prescription of medicine.
 
 ## Technologies used
