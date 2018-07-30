@@ -4,11 +4,23 @@ _A booking app for your healthcare appointments_
 
 Proposed level of achievement: **Apollo 11**
 
-## Product showcase (w User Stories)
+## Product showcase
 
-Some clips showing the use case
-- Wobile
-- Mbappe
+### Mobile
+1. Retrieves nearest clinics to user and provides search/filter capabilities
+2. Provides an intuitive swiping UI for user to browse through nearby clinics
+3. Quick and easy booking in just **3 taps**
+<div>
+    <img style="" src="https://raw.githubusercontent.com/yujiatay/LocateMD/master/docs/videos/search%20bar.gif" width="30%"/>
+    <img style="" src="https://raw.githubusercontent.com/yujiatay/LocateMD/master/docs/videos/swiper.gif" width="30%"/>
+    <img style="" src="https://raw.githubusercontent.com/yujiatay/LocateMD/master/docs/videos/booking.gif" width="30%"/>
+</div>
+
+_Gifs may appear fuzzy due to low screen resolution, zoom in for a clearer view._
+
+### Webapp
+1. View booked appointments and real-time queue for their clinic, **updated in real-time** 
+<img style="" src="https://raw.githubusercontent.com/yujiatay/LocateMD/master/docs/videos/webapp.gif" />
 
 ## Outline of Features
 
@@ -81,7 +93,8 @@ Some clips showing the use case
 - Travel times to clinics
     - We were looking into different routing APIs including Google's Distance Matrix API. We eventually settled on OneMap's API as it is free, but our current implementation attempt is still buggy.
 - Integration with other calendars
-    - With the inclusion of the notification system for booked appointments, exporting to calendars became a less essential feature. It is also difficult to identify all the popular calendar apps used
+    - We found it difficult to identify all the popular calendar formats used. We believe that it will be more sensible for active users to suggest their preferred export formats, and provide this feature then.
+    - This feature will also be more meaningful when we get in touch with actual clinics, as our calendar entries can include more useful information such as a checklist of any documents needed for the appointment.
 
 ## UI/UX
 
