@@ -76,7 +76,7 @@ Some clips showing the use case
     - Clinics are able to view all their existing bookings displayed in a table and understand more about their demand and peak hours.
     - The list of appointments are updated in real time as patients queue or book for appointments.
 
-#### Features not implemented
+### Features not implemented
 
 - Travel times to clinics
     - We were looking into different routing APIs including Google's Distance Matrix API. We eventually settled on OneMap's API as it is free, but our current implementation attempt is still buggy.
