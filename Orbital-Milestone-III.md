@@ -4,20 +4,20 @@ _A booking app for your healthcare appointments_
 
 Proposed level of achievement: **Apollo 11**
 
-### Product showcase (w User Stories)
+## Product showcase (w User Stories)
 
 Some clips showing the use case
 - Wobile
 - Mbappe
 
-### Outline of Features
+## Outline of Features
 
-#### What's New
+### What's New
 - [Queue and Booking System](#Queue-and-Booking-System)
 - [Notifications](#Mobile-App)
 - [Signup form](#Web-App)
 
-#### Queue and Booking System
+### Queue and Booking System
 - Concerns:
     - Slotting patients into existing queues
     - Resolving real-time queue with clashing booked slots
@@ -37,7 +37,7 @@ Some clips showing the use case
         - To resolve potential race conditions from multiple users trying to queue for the same slot, appointment creation is wrapped as a transaction. Appointment resolution will be restarted if another appointment is resolved earlier to take the new reference.
         - A HTTP Request is exposed to allow clients to ask for updates to queue time estimates for clinics.
 
-#### Backend Database
+### Backend Database
 
 - User management
     - Users to our service are registered and authenticated using Firebase. This provides us with sufficiently secure user management that also works with our Firebase database.
@@ -46,7 +46,7 @@ Some clips showing the use case
     - Through the use of Firebase rules, we have enforced auth-based read and write permissions.
     - Validators are also used to ensure that database writes are in the right format to prevent database corruption. 
 
-#### Mobile App
+### Mobile App
 
 - Search / Find nearby clinics 
     - Users are presented with the nearest clinics to them on an elegant Map view. They can choose to either manually search for their preferred clinics or take a pick from our selection.
@@ -66,7 +66,7 @@ Some clips showing the use case
     - The appointments screen is designed to be intuitive so that users can easily see all the important details straight away. These include the clinic they booked at and date and time of their appointment.
     - We also provide a cancellation option for emergencies. 
 
-#### Web App
+### Web App
 
 - Signup Form
     - Clinics are presented with an onboarding form that requires them to input their essential details such as their contact information, address, and opening hours.
@@ -83,7 +83,7 @@ Some clips showing the use case
 - Integration with other calendars
     - With the inclusion of the notification system for booked appointments, 
 
-### UI/UX
+## UI/UX
 
 <table>
   <tr>
@@ -122,7 +122,7 @@ Some clips showing the use case
   </tr>
 </table>
 
-### User Testing 
+## User Testing 
 
 We attempted the following methods to help improve our project:
 - User stories
@@ -130,7 +130,7 @@ We attempted the following methods to help improve our project:
 - 
     - Towards the end of Milestone II as well as the beginning of Milestone III, we went around asking our colleagues and friends to try using our app prototype and we received helpful feedback e.g. UI components can be clearer, questions about our functionalities, and suggestions to better suit their needs e.g. online prescription of medicine.
 
-### Technologies used
+## Technologies used
 
 - ReactJS / React Native for the web and mobile app
 - Firebase for its Cloud Functions and Real-time Database capabilities
