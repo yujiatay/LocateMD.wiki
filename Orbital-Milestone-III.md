@@ -26,7 +26,7 @@ _Gifs may appear fuzzy due to low screen resolution, zoom in for a clearer view.
 
 #### What's New
 - [Queue and Booking System](#queue-and-booking-system)
-- [Notifications](#mobile-app)
+- [Push Notifications](#mobile-app)
 - [Signup form](#web-app)
 
 ### Queue and Booking System
