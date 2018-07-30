@@ -12,12 +12,12 @@ Some clips showing the use case
 
 ## Outline of Features
 
-### What's New
+#### What's New
 - [Queue and Booking System](#Queue-and-Booking-System)
 - [Notifications](#Mobile-App)
 - [Signup form](#Web-App)
 
-### Queue and Booking System
+## Queue and Booking System
 - Concerns:
     - Slotting patients into existing queues
     - Resolving real-time queue with clashing booked slots
