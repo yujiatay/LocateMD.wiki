@@ -81,7 +81,7 @@ Some clips showing the use case
 - Travel times to clinics
     - We were looking into different routing APIs including Google's Distance Matrix API. We eventually settled on OneMap's API as it is free, but our current implementation attempt is still buggy.
 - Integration with other calendars
-    - With the inclusion of the notification system for booked appointments, 
+    - With the inclusion of the notification system for booked appointments, exporting to calendars became a less essential feature. It is also difficult to identify all the popular calendar apps used
 
 ## UI/UX
 
