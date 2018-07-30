@@ -14,8 +14,8 @@ Some clips showing the use case
 
 #### What's New
 - [Queue and Booking System](#queue-and-booking-system)
-- [Notifications](#Mobile-App)
-- [Signup form](#Web-App)
+- [Notifications](#mobile-app)
+- [Signup form](#web-app)
 
 ### Queue and Booking System
 - Concerns:
