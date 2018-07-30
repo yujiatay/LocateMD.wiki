@@ -13,7 +13,7 @@ Some clips showing the use case
 ## Outline of Features
 
 #### What's New
-- [Queue and Booking System](#Queue-and-Booking-System)
+- [Queue and Booking System](#queue-and-booking-system)
 - [Notifications](#Mobile-App)
 - [Signup form](#Web-App)
 
