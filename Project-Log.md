@@ -19,8 +19,9 @@
 | 15 | Milestone 2 Deliverables | 2 Jul | 5 | 5 | Time was spent on user testing and creation of report, poster and videos. | 
 | 16 | User testing | 16 - 20 Jul | 15 | 15 | Before continuing with development, we wanted to find out more extensively about how our app appeals to users. As such, we spent the past week getting potential users to try our working prototype.
 | 17 | App development at our free time | 22 - 25 Jul | 8 | 8 | We resumed programming and began to work on features that we have stated in our Milestone II report such as the onboarding form for clinics and travel time estimation for end users. A minor setback we faced was when we assumed we could use Google Maps Distance Matrix to calculate travel time but it turned out to be paid service. Fortunately, we found an alternative - OneMap API which is free and provides other details regarding the routes.|
-| 18 | App development at our free time | 27 - 29 | 5 | 5 | During this period, our aim is to refine the app to make more polished instead of introducing new features. we completed a few enhancements, such as our onboarding form for clinic registration and push notifications for appointment reminders on mobile. |
+| 18 | App development at our free time | 27 - 29 Jul | 5 | 5 | During this period, our aim is to refine the app to make more polished instead of introducing new features. we completed a few enhancements, such as our onboarding form for clinic registration and push notifications for appointment reminders on mobile. |
+| 19 | Milestone III submission | 29 - 30 Jul | 5 | 5 | We spent a bulk of this time filming the videos because we wanted to give a full explanation of all the work we've done. |
 
 | Total hours | Yu Jia | John |
 | ----------- | ------ | ---- |
-| 332 | 166 | 166 |
+| 342 | 171 | 171 |
